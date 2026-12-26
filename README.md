@@ -31,8 +31,8 @@
 .github/
 └── workflows/
     ├── docker-build-push-nginx.yml    # GitHub Actions 构建并发布到 Docker Hub
-	├── image-scan.yml                 # 已发布的 Docker Hub 镜像做 Trivy 漏洞扫描
-	├── cleanup-cache.yml              # 清理 Actions 缓存
+    ├── image-scan.yml                 # 已发布的 Docker Hub 镜像做 Trivy 漏洞扫描
+    ├── cleanup-cache.yml              # 清理 Actions 缓存
     └── static-checks.yml              # 静态检查
 	
 nginx/
