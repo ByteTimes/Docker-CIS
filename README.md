@@ -90,16 +90,16 @@ php/
 ├── DOCKER-USAGE.md                    # 📖 Docker 使用教程（可独立发布）
 │
 ├── conf/                              # PHP 配置文件（内置，构建时 COPY 到镜像）
-│   ├── php.ini                       # PHP 主配置文件（生产优化）
-│   ├── php-fpm.conf                  # PHP-FPM 主配置文件
-│   └── www.conf                      # PHP-FPM 进程池配置
+│   ├── php.ini                        # PHP 主配置文件（生产优化）
+│   ├── php-fpm.conf                   # PHP-FPM 主配置文件
+│   └── www.conf                       # PHP-FPM 进程池配置
 │
 ├── deploy/                            # 部署包（可发布到其他仓库供用户使用）
-│   ├── README.md                     # Docker 使用教程
-│   ├── DOCKER-USAGE.md               # Docker 使用详细教程
-│   └── docker-compose.yml            # 用户部署用 Compose 文件
+│   ├── README.md                      # Docker 使用教程
+│   ├── DOCKER-USAGE.md                # Docker 使用详细教程
+│   └── docker-compose.yml             # 用户部署用 Compose 文件
 │
 └── tests/
-    ├── validate.sh                   # 自动化安全验证脚本
-    └── README.md                     # 📖 测试说明
+    ├── validate.sh                    # 自动化安全验证脚本
+    └── README.md                      # 📖 测试说明
 ```
